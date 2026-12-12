@@ -55,7 +55,7 @@ sudo systemctl disable ovsdb-server.service
 
 Then delete OVS bridge again as below:
 
-`sudo ovs-vsctl del-br <网桥名称>`
+`sudo ovs-vsctl del-br enp3s0-ovs # my active ovs`
 
 Finally reboot and check the status as below:
 
